@@ -1,0 +1,164 @@
+<!doctype html>
+<!-- language: HTML5, file: portfolio/index.html, target: modern browsers; no build step, no dependencies -->
+<!-- SLOTS: replace Sarthak Rawat, sarthakrawat0617@gmail.com, 9818279348, the four social hrefs, and the portrait src. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarthak Rawat - Creative Developer</title>
+  <meta name="description" content="Selected work and experiments by Sarthak Rawat, web developer and creative coder.">
+  <meta name="theme-color" content="#FFF5EE">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+    <span class="cursor__label"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand magnetic" href="#top" data-cursor="link">SR<span class="nav__dot">.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="magnetic" href="#work" data-cursor="link">Work</a>
+      <a class="magnetic" href="#about" data-cursor="link">About</a>
+      <a class="magnetic" href="#lab" data-cursor="link">Lab</a>
+      <a class="magnetic" href="#contact" data-cursor="link">Contact</a>
+    </nav>
+    <button class="theme-toggle magnetic" type="button" aria-label="Switch colour theme" data-cursor="link">
+      <span class="theme-toggle__glyph">◐</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__meta">
+        <span class="pill"><i></i> Available for select projects</span>
+        <span class="hero__loc">21 / based everywhere, working online</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__line" style="--i:0">I build</span>
+        <span class="hero__line hero__line--accent" style="--i:1">digital things</span>
+        <span class="hero__line" style="--i:2">that <em>move.</em></span>
+      </h1>
+      <div class="hero__body">
+        <p class="hero__lede">I'm <b>Sarthak Rawat</b> - a web developer and creative coder. I turn rough ideas into polished interfaces with motion that means something.</p>
+        <div class="hero__portrait" data-cursor="view">
+          <div class="hero__portrait-frame">
+            <img src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat">
+          </div>
+          <span class="hero__portrait-tag">Sarthak / developer</span>
+        </div>
+      </div>
+      <a class="hero__scroll magnetic" href="#work" data-cursor="link">Scroll to explore <span>↓</span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>INTERACTION — MOTION — CRAFT — DETAIL — </span>
+        <span>INTERACTION — MOTION — CRAFT — DETAIL — </span>
+      </div>
+    </div>
+
+    <section class="section work" id="work">
+      <div class="section__head reveal">
+        <span class="eyebrow">01 / Selected work</span>
+        <h2>Projects with an outcome.</h2>
+        <p>Not thirty thumbnails. Six things I'm proud of, with what changed because of them.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter is-active magnetic" type="button" data-filter="all" data-cursor="link">All</button>
+        <button class="filter magnetic" type="button" data-filter="web" data-cursor="link">Web apps</button>
+        <button class="filter magnetic" type="button" data-filter="motion" data-cursor="link">Motion</button>
+        <button class="filter magnetic" type="button" data-filter="experiment" data-cursor="link">Experiments</button>
+        <span class="filters__count" aria-live="polite">6 projects</span>
+      </div>
+      <div class="work__grid" id="work-grid">
+        <article class="card reveal" data-tag="web" style="--i:0">
+          <div class="card__visual card__visual--a"><span>01</span></div>
+          <div class="card__body"><h3>Atlas Dashboard</h3><p>Replaced a 14-click reporting flow with one command palette. Support tickets down 38%.</p><span class="card__tags">Product / React</span></div>
+        </article>
+        <article class="card reveal" data-tag="motion" style="--i:1">
+          <div class="card__visual card__visual--b"><span>02</span></div>
+          <div class="card__body"><h3>Kinetic Type Lab</h3><p>Scroll-driven typography study. 40k visitors, 2.1k GitHub stars, zero libraries.</p><span class="card__tags">Motion / CSS</span></div>
+        </article>
+        <article class="card reveal" data-tag="experiment" style="--i:2">
+          <div class="card__visual card__visual--c"><span>03</span></div>
+          <div class="card__body"><h3>Signal Garden</h3><p>An audio-reactive canvas you can play with. Built in a weekend, still getting emails.</p><span class="card__tags">Canvas / Web Audio</span></div>
+        </article>
+        <article class="card reveal" data-tag="web" style="--i:3">
+          <div class="card__visual card__visual--d"><span>04</span></div>
+          <div class="card__body"><h3>Parcel Console</h3><p>Logistics UI with optimistic updates and undo. Cut average task time from 90s to 34s.</p><span class="card__tags">Systems / TypeScript</span></div>
+        </article>
+        <article class="card reveal" data-tag="motion" style="--i:4">
+          <div class="card__visual card__visual--e"><span>05</span></div>
+          <div class="card__body"><h3>Editorial 26</h3><p>Native View Transitions for a magazine prototype. LCP 1.4s on a mid-range phone.</p><span class="card__tags">Editorial / CSS</span></div>
+        </article>
+        <article class="card reveal" data-tag="experiment" style="--i:5">
+          <div class="card__visual card__visual--f"><span>06</span></div>
+          <div class="card__body"><h3>Cursor Theory</h3><p>Context-aware cursor states that change meaning per target, not just size on hover.</p><span class="card__tags">Interaction / JS</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about__portrait reveal" data-cursor="view">
+        <img src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat">
+      </div>
+      <div class="about__copy reveal">
+        <span class="eyebrow">02 / About</span>
+        <h2>Design sense, developer hands.</h2>
+        <p>I work at the seam where interface craft meets engineering discipline. That means I care about the 4.5:1 contrast floor and the retry policy in the same breath.</p>
+        <ul class="about__list">
+          <li><b>Frontend</b> - TypeScript, React, Astro, native CSS</li>
+          <li><b>Motion</b> - View Transitions, scroll-driven animation, Web Animations API</li>
+          <li><b>Debug</b> - minimal repro, boundary instrumentation, regression test</li>
+        </ul>
+        <a class="btn magnetic" href="#contact" data-cursor="link">Let's talk <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab">
+      <div class="section__head reveal">
+        <span class="eyebrow">03 / Lab</span>
+        <h2>The playground.</h2>
+        <p>Move your cursor. Click a card. The site is the demo.</p>
+      </div>
+      <div class="lab__tiles reveal">
+        <button class="tile magnetic" type="button" data-cursor="view" data-tile="tilt"><span>Tilt / 01</span><b>Shift the plane</b></button>
+        <button class="tile magnetic" type="button" data-cursor="view" data-tile="invert"><span>Invert / 02</span><b>Flip the field</b></button>
+        <button class="tile magnetic" type="button" data-cursor="view" data-tile="drift"><span>Drift / 03</span><b>Find the dot</b></button>
+      </div>
+      <p class="lab__hint" aria-live="polite" id="lab-hint">Try a tile.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="reveal">
+        <span class="eyebrow">04 / Contact</span>
+        <h2>Have something<br><em>worth building?</em></h2>
+        <p>Tell me the rough version. I'll ask for the missing pieces and send back a plan.</p>
+      </div>
+      <div class="contact__links reveal">
+        <a class="contact__mail magnetic" href="mailto:sarthakrawat0617@gmail.com" data-cursor="link">sarthakrawat0617@gmail.com <span>↗</span></a>
+        <p class="contact__phone">or call / WhatsApp: <b>9818279348</b></p>
+        <div class="socials">
+          <a class="magnetic" href="#" data-cursor="link" aria-label="GitHub">GitHub</a>
+          <a class="magnetic" href="#" data-cursor="link" aria-label="LinkedIn">LinkedIn</a>
+          <a class="magnetic" href="#" data-cursor="link" aria-label="X">X / Twitter</a>
+          <a class="magnetic" href="#" data-cursor="link" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Sarthak Rawat</span>
+    <span>Built with native CSS and a little curiosity.</span>
+    <a href="#top" class="magnetic" data-cursor="link">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
