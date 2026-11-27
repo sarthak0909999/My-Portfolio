@@ -13,7 +13,8 @@ Double-click `index.html` to open it. No install, no build, no server.
 
 ## Still placeholders
 
-- Four social links are `href="#"`. Open `index.html`, find `href="#"` and replace each one with a real profile URL (GitHub, LinkedIn, X, Instagram).
+- GitHub is live: `https://github.com/sarthak-6b66` (opens in a new tab).
+- Three social links are still `href="#"`. Open `index.html`, find `href="#"` and replace each one with a real profile URL (LinkedIn, X, Instagram).
 - The six project cards are demo copy with example outcomes. Replace the titles, descriptions and metrics with your real work. Keep the outcome line - that is what makes the portfolio credible.
 
 ## What is already built
