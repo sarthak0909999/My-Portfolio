@@ -14,6 +14,7 @@ Double-click `index.html` to open it. No install, no build, no server.
 ## Still placeholders
 
 - GitHub is live: `https://github.com/sarthak-6b66` (opens in a new tab).
+- APEX / NOCTURNE card links to the live showroom: `https://apexx-eta.vercel.app` (opens in a new tab). Verified: seven-chapter Lamborghini Aventador SVJ experience with draggable car and in-browser sound.
 - Three social links are still `href="#"`. Open `index.html`, find `href="#"` and replace each one with a real profile URL (LinkedIn, X, Instagram).
 - The six project cards are demo copy with example outcomes. Replace the titles, descriptions and metrics with your real work. Keep the outcome line - that is what makes the portfolio credible.
 

@@ -196,6 +196,12 @@ h2 em { font-family: ui-serif, Georgia, serif; font-weight: 400; color: var(--ac
 .card__body h3 { font-size: 20px; }
 .card__body p { color: var(--muted); font-size: 14px; }
 .card__tags { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.card__link {
+  justify-self: start; margin-top: 2px; font-size: 13px; font-weight: 650;
+  border-bottom: 2px solid var(--accent); padding-bottom: 2px;
+  transition: gap var(--dur), opacity var(--dur);
+}
+.card__link:hover { opacity: .65; }
 
 /* ---- about ---- */
 .about { display: grid; grid-template-columns: .8fr 1.2fr; gap: var(--s7); align-items: center; }
