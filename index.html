@@ -1,0 +1,204 @@
+<!doctype html>
+<!-- language: HTML5, file: portfolio/index.html, target: modern browsers; no build step, zero dependencies -->
+<!-- SLOTS: sarthakrawat0617@gmail.com, 9818279348, https://github.com/sarthak-6b66 (verified handle),
+     LinkedIn/X/Instagram hrefs remain # until the operator supplies real URLs. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarthak Rawat — Creative Developer</title>
+  <meta name="description" content="Portfolio of Sarthak Rawat — web developer and creative coder. Selected projects: Orbital Apex and Nehar Arora. Dark, deliberate interfaces with motion that means something.">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta property="og:title" content="Sarthak Rawat — Creative Developer">
+  <meta property="og:description" content="Web apps and motion design that solve problems with purpose.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+    <span class="cursor__label"></span>
+  </div>
+
+  <header class="nav">
+    <a class="nav__brand magnetic" href="#top" data-cursor="link">SR<span class="nav__dot">.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="magnetic" href="#work" data-cursor="link">Work</a>
+      <a class="magnetic" href="#about" data-cursor="link">About</a>
+      <a class="magnetic" href="#skills" data-cursor="link">Skills</a>
+      <a class="magnetic" href="#contact" data-cursor="link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__meta">
+        <span class="pill"><i></i>Available for select projects</span>
+        <span class="hero__loc">Delhi, IN · Working online</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__line" style="--i:0">I build</span>
+        <span class="hero__line hero__line--accent" style="--i:1">interfaces that</span>
+        <span class="hero__line" style="--i:2">move <em>with purpose.</em></span>
+      </h1>
+      <div class="hero__body">
+        <div class="hero__copy">
+          <p class="hero__lede">I'm <b>Sarthak Rawat</b> — a web developer and creative coder. I turn rough ideas into polished interfaces where motion carries meaning, not decoration.</p>
+          <div class="hero__actions">
+            <a class="btn magnetic" href="#work" data-cursor="link">See my work <span>↓</span></a>
+            <a class="btn btn--ghost magnetic" href="#contact" data-cursor="link">Get in touch <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll magnetic" href="#work" data-cursor="link">Scroll to explore <span>↓</span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>INTERACTION — MOTION — CRAFT — DETAIL — SYSTEMS — </span>
+        <span>INTERACTION — MOTION — CRAFT — DETAIL — SYSTEMS — </span>
+      </div>
+    </div>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="section__head reveal">
+        <span class="eyebrow">01 / Selected work</span>
+        <h2>Projects with an <em>outcome.</em></h2>
+        <p>Not thirty thumbnails. Two things I shipped end to end — design, build, and the reasoning in between.</p>
+      </div>
+      <div class="work__grid" id="work-grid">
+
+        <article class="card reveal" data-tag="web" style="--i:0" data-cursor="view">
+          <div class="card__visual card__visual--orbital">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Abstract orbital rings around a core planet" focusable="false">
+              <defs>
+                <radialGradient id="orbCore" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#8b7bff"/>
+                  <stop offset="100%" stop-color="#16162b"/>
+                </radialGradient>
+              </defs>
+              <circle cx="200" cy="150" r="46" fill="url(#orbCore)"/>
+              <ellipse cx="200" cy="150" rx="118" ry="44" fill="none" stroke="rgba(228,228,231,.55)" stroke-width="1" transform="rotate(-18 200 150)"/>
+              <ellipse cx="200" cy="150" rx="150" ry="62" fill="none" stroke="rgba(228,228,231,.28)" stroke-width="1" transform="rotate(-18 200 150)"/>
+              <ellipse cx="200" cy="150" rx="96" ry="30" fill="none" stroke="#8b7bff" stroke-width="1.5" transform="rotate(-18 200 150)"/>
+              <circle cx="296" cy="150" r="5" fill="#8b7bff" transform="rotate(-18 200 150)"/>
+              <circle cx="104" cy="150" r="3.5" fill="rgba(228,228,231,.8)"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <h3>Orbital Apex</h3>
+            <p>A cinematic space exploration experience — "The Infinite Frontier." Scroll-driven chapters, a 3D globe you can drag, and sound synthesised in-browser.</p>
+            <span class="card__tags">Next.js · React Three Fiber · GSAP · Lenis</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="motion" style="--i:1" data-cursor="view">
+          <div class="card__visual card__visual--atelier">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Editorial grid of type and swatches" focusable="false">
+              <rect x="40" y="48" width="140" height="14" rx="7" fill="rgba(228,228,231,.85)"/>
+              <rect x="40" y="72" width="96" height="14" rx="7" fill="rgba(228,228,231,.35)"/>
+              <rect x="40" y="96" width="120" height="14" rx="7" fill="rgba(228,228,231,.55)"/>
+              <rect x="40" y="132" width="320" height="1" fill="rgba(228,228,231,.25)"/>
+              <rect x="40" y="152" width="90" height="100" rx="6" fill="#8b7bff"/>
+              <rect x="142" y="152" width="62" height="46" rx="6" fill="rgba(228,228,231,.18)"/>
+              <rect x="216" y="152" width="62" height="46" rx="6" fill="rgba(228,228,231,.38)"/>
+              <rect x="290" y="152" width="70" height="100" rx="6" fill="rgba(228,228,231,.1)"/>
+              <rect x="142" y="206" width="136" height="46" rx="6" fill="rgba(139,123,255,.35)"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <h3>Nehar Arora</h3>
+            <p>A creative portfolio for a designer's atelier — editorial type, generative layout blocks, and micro-interactions that respond to the cursor.</p>
+            <span class="card__tags">Next.js · Tailwind · GSAP · Motion</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about__grid">
+        <div class="about__copy">
+          <span class="eyebrow reveal" style="--i:0">02 / About</span>
+          <h2 class="reveal" style="--i:1">Design sense, developer hands.</h2>
+          <p class="reveal" style="--i:2">I work at the seam where interface craft meets engineering discipline — I care about the 4.5:1 contrast floor and the retry policy in the same breath. I build fast, accessible sites and apps that stay fast in the hand, not just in Lighthouse.</p>
+          <p class="reveal" style="--i:3">Based in Delhi, working with clients online. When I'm not shipping, I'm pulling apart award-winning sites to see what makes their motion feel right.</p>
+        </div>
+        <div class="about__facts reveal" style="--i:4">
+          <div class="fact"><b>Location</b><span>Delhi, IN (GMT+5:30)</span></div>
+          <div class="fact"><b>Focus</b><span>Web apps · Motion · Design systems</span></div>
+          <div class="fact"><b>Stack</b><span>TypeScript · React · Next.js · Native CSS · GSAP</span></div>
+          <div class="fact"><b>Status</b><span>Open to select projects</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section__head reveal">
+        <span class="eyebrow">03 / Skills</span>
+        <h2>The tools I <em>reach for.</em></h2>
+      </div>
+      <div class="skills__grid">
+        <div class="skill reveal" style="--i:0">
+          <span class="skill__index">01</span>
+          <h3>Frontend</h3>
+          <p>TypeScript, React, Next.js, Astro. Component architecture, state design, and native CSS I can maintain six months later.</p>
+          <ul class="skill__list"><li>TypeScript</li><li>React / Next.js</li><li>CSS architecture</li><li>Astro</li></ul>
+        </div>
+        <div class="skill reveal" style="--i:1">
+          <span class="skill__index">02</span>
+          <h3>Motion</h3>
+          <p>View Transitions API, scroll-driven animation, GSAP timelines, Lenis smooth scroll. Motion that means something or it gets cut.</p>
+          <ul class="skill__list"><li>View Transitions</li><li>GSAP</li><li>Scroll-driven CSS</li><li>Lenis</li></ul>
+        </div>
+        <div class="skill reveal" style="--i:2">
+          <span class="skill__index">03</span>
+          <h3>Design</h3>
+          <p>Figma, UI systems, typography, and accessibility as a floor not a feature. WCAG AA contrast, keyboard paths, reduced-motion honoured.</p>
+          <ul class="skill__list"><li>Figma</li><li>Design systems</li><li>Accessibility</li><li>Typography</li></ul>
+        </div>
+        <div class="skill reveal" style="--i:3">
+          <span class="skill__index">04</span>
+          <h3>Engineering</h3>
+          <p>Node, REST APIs, performance budgets, and testing. LCP under 2.5s on a throttled phone or the build isn't done.</p>
+          <ul class="skill__list"><li>Node / APIs</li><li>Performance budgets</li><li>Testing</li><li>Deployment</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact__head reveal">
+        <span class="eyebrow">04 / Contact</span>
+        <h2>Have something <em>worth building?</em></h2>
+        <p>Tell me the rough version. I'll ask for the missing pieces and send back a plan with a timeline.</p>
+      </div>
+      <div class="contact__grid reveal" style="--i:1">
+        <a class="contact__mail magnetic" href="mailto:sarthakrawat0617@gmail.com" data-cursor="link">sarthakrawat0617@gmail.com <span>↗</span></a>
+        <p class="contact__phone">or call / WhatsApp: <b>9818279348</b></p>
+        <div class="socials">
+          <a class="magnetic" href="https://github.com/sarthak-6b66" target="_blank" rel="noopener noreferrer" data-cursor="link" aria-label="GitHub — sarthak-6b66">GitHub</a>
+          <a class="magnetic" href="#" target="_blank" rel="noopener noreferrer" data-cursor="link" aria-label="LinkedIn">LinkedIn</a>
+          <a class="magnetic" href="#" target="_blank" rel="noopener noreferrer" data-cursor="link" aria-label="X — Twitter">X</a>
+          <a class="magnetic" href="#" target="_blank" rel="noopener noreferrer" data-cursor="link" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Sarthak Rawat</span>
+    <span class="footer__note">Built with native CSS and a little curiosity.</span>
+    <a href="#top" class="footer__top magnetic" data-cursor="link">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
