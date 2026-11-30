@@ -47,7 +47,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 h1, h2, h3, p { margin: 0; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
-::selection { background: var(--accent); color: #fff; }
+::selection { background: var(--accent); color: #16162B; }
 
 .skip-link {
   position: fixed; left: var(--s2); top: -80px; z-index: 100;
@@ -147,11 +147,15 @@ h2 em { font-family: ui-serif, Georgia, serif; font-weight: 400; color: var(--ac
 }
 .hero__portrait:hover .hero__portrait-frame { transform: rotate(0deg) scale(1.02); }
 .hero__portrait-tag {
-  position: absolute; bottom: -12px; left: -14px; background: var(--accent); color: #fff;
+  position: absolute; bottom: -12px; left: -14px; background: var(--accent); color: #16162B;
   font-size: 11px; letter-spacing: .1em; text-transform: uppercase; padding: 7px 12px; border-radius: 999px;
 }
 .hero__scroll { margin-top: auto; padding-top: var(--s6); font-size: 13px; color: var(--muted); }
 .hero__scroll span { color: var(--accent); margin-left: 8px; }
+
+/* hero: clean two-column copy + conversion actions */
+.hero__copy { display: grid; gap: var(--s4); align-content: end; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: var(--s2); }
 
 /* ---- marquee ---- */
 .marquee { overflow: hidden; border-block: 1px solid var(--line); background: var(--panel); padding: var(--s2) 0; }
@@ -213,11 +217,13 @@ h2 em { font-family: ui-serif, Georgia, serif; font-weight: 400; color: var(--ac
 .btn {
   justify-self: start; display: inline-flex; align-items: center; gap: var(--s2);
   padding: 14px 22px; min-height: 48px; border-radius: 999px;
-  background: var(--accent); color: #fff; font-weight: 650;
+  background: var(--accent); color: #16162B; font-weight: 650;
   transition: transform var(--dur) var(--ease), filter var(--dur);
 }
 .btn:hover { filter: brightness(1.08); }
 .btn span { font-size: 18px; }
+.btn--ghost { background: transparent; color: var(--fg); border: 1px solid var(--line); }
+.btn--ghost:hover { border-color: var(--accent); background: var(--panel); filter: none; }
 
 /* ---- lab ---- */
 .lab__tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); }
@@ -264,6 +270,9 @@ h2 em { font-family: ui-serif, Georgia, serif; font-weight: 400; color: var(--ac
   @media (prefers-reduced-motion: no-preference) {
     .section__head h2 { animation: drift-in linear both; animation-timeline: view(); animation-range: entry 5% cover 35%; }
     @keyframes drift-in { from { opacity: .35; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+    /* hero portrait: subtle scroll parallax, transform only, no layout thrash */
+    .hero__portrait { animation: hero-parallax linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
+    @keyframes hero-parallax { from { transform: translateY(0); } to { transform: translateY(-28px); } }
   }
 }
 
