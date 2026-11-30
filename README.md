@@ -20,10 +20,23 @@ project `portfoliio-murex-ten`).
 ## Sections
 
 1. **Hero** — animated three-line title, availability pill, two CTAs
-2. **Work** — Orbital Apex + Nehar Arora, tilt cards with original SVG art
+2. **Work** — four projects with live motion screenshots (table below)
 3. **About** — positioning copy + facts panel
 4. **Skills** — four discipline cards with stack chips
 5. **Contact** — mail / phone / socials
+
+## Projects shown
+
+| Project | Source | Stack | Screenshot |
+|---|---|---|---|
+| Apex / Nocturne | `C:\Users\sarth\apex-nocturne` | Next 15 · React Three Fiber · Three.js · GSAP · Lenis | `assets/apex-motion.jpg` |
+| Neha Arora — The Atelier | `C:\Users\sarth\neha-arora-atelier` | Next 16 · GSAP · Lenis · Motion · ThreadCursor | `assets/neha-motion.jpg` |
+| ATELIER — Interior Design | `C:\Users\sarth\atelier` | Next 16 · Tailwind 4 · GSAP ScrollTrigger | `assets/interior-motion.jpg` |
+| Nexus — AI Workspace | `C:\Users\sarth\nexus` | Next 16 · React Flow · Framer Motion · Recharts | `assets/nexus-motion.jpg` |
+
+Screenshots are JPEG viewport captures of each project's running dev server
+(hero / dashboard-canvas view), taken 2026-12-01. To re-capture: start each
+project's dev server, screenshot the viewport, drop it into `assets/`.
 
 ## Interaction system
 
