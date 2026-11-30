@@ -69,52 +69,51 @@
       <div class="section__head reveal">
         <span class="eyebrow">01 / Selected work</span>
         <h2>Projects with an <em>outcome.</em></h2>
-        <p>Not thirty thumbnails. Two things I shipped end to end — design, build, and the reasoning in between.</p>
+        <p>Four builds I shipped end to end — motion systems, dashboards, and showrooms. Each screenshot is a live capture from the running build.</p>
       </div>
       <div class="work__grid" id="work-grid">
 
         <article class="card reveal" data-tag="web" style="--i:0" data-cursor="view">
-          <div class="card__visual card__visual--orbital">
-            <svg viewBox="0 0 400 300" role="img" aria-label="Abstract orbital rings around a core planet" focusable="false">
-              <defs>
-                <radialGradient id="orbCore" cx="50%" cy="50%" r="50%">
-                  <stop offset="0%" stop-color="#8b7bff"/>
-                  <stop offset="100%" stop-color="#16162b"/>
-                </radialGradient>
-              </defs>
-              <circle cx="200" cy="150" r="46" fill="url(#orbCore)"/>
-              <ellipse cx="200" cy="150" rx="118" ry="44" fill="none" stroke="rgba(228,228,231,.55)" stroke-width="1" transform="rotate(-18 200 150)"/>
-              <ellipse cx="200" cy="150" rx="150" ry="62" fill="none" stroke="rgba(228,228,231,.28)" stroke-width="1" transform="rotate(-18 200 150)"/>
-              <ellipse cx="200" cy="150" rx="96" ry="30" fill="none" stroke="#8b7bff" stroke-width="1.5" transform="rotate(-18 200 150)"/>
-              <circle cx="296" cy="150" r="5" fill="#8b7bff" transform="rotate(-18 200 150)"/>
-              <circle cx="104" cy="150" r="3.5" fill="rgba(228,228,231,.8)"/>
-            </svg>
+          <div class="card__visual">
+            <img src="assets/apex-motion.jpg" alt="Apex Nocturne showroom — cinematic hero with the vehicle rendered against the night backdrop" width="1280" height="800" loading="lazy" decoding="async">
           </div>
           <div class="card__body">
-            <h3>Orbital Apex</h3>
-            <p>A cinematic space exploration experience — "The Infinite Frontier." Scroll-driven chapters, a 3D globe you can drag, and sound synthesised in-browser.</p>
-            <span class="card__tags">Next.js · React Three Fiber · GSAP · Lenis</span>
+            <h3>Apex / Nocturne</h3>
+            <p>A cinematic seven-chapter showroom for the Aventador SVJ. Drag the car, scroll the story, sound synthesised in-browser. WebGL scene with GSAP timelines and Lenis smooth scroll.</p>
+            <span class="card__tags">Next.js · React Three Fiber · Three.js · GSAP · Lenis</span>
           </div>
         </article>
 
-        <article class="card reveal" data-tag="motion" style="--i:1" data-cursor="view">
-          <div class="card__visual card__visual--atelier">
-            <svg viewBox="0 0 400 300" role="img" aria-label="Editorial grid of type and swatches" focusable="false">
-              <rect x="40" y="48" width="140" height="14" rx="7" fill="rgba(228,228,231,.85)"/>
-              <rect x="40" y="72" width="96" height="14" rx="7" fill="rgba(228,228,231,.35)"/>
-              <rect x="40" y="96" width="120" height="14" rx="7" fill="rgba(228,228,231,.55)"/>
-              <rect x="40" y="132" width="320" height="1" fill="rgba(228,228,231,.25)"/>
-              <rect x="40" y="152" width="90" height="100" rx="6" fill="#8b7bff"/>
-              <rect x="142" y="152" width="62" height="46" rx="6" fill="rgba(228,228,231,.18)"/>
-              <rect x="216" y="152" width="62" height="46" rx="6" fill="rgba(228,228,231,.38)"/>
-              <rect x="290" y="152" width="70" height="100" rx="6" fill="rgba(228,228,231,.1)"/>
-              <rect x="142" y="206" width="136" height="46" rx="6" fill="rgba(139,123,255,.35)"/>
-            </svg>
+        <article class="card reveal" data-tag="web" style="--i:1" data-cursor="view">
+          <div class="card__visual">
+            <img src="assets/neha-motion.jpg" alt="Neha Arora atelier homepage — editorial type over a couture photograph" width="1280" height="800" loading="lazy" decoding="async">
           </div>
           <div class="card__body">
-            <h3>Nehar Arora</h3>
-            <p>A creative portfolio for a designer's atelier — editorial type, generative layout blocks, and micro-interactions that respond to the cursor.</p>
-            <span class="card__tags">Next.js · Tailwind · GSAP · Motion</span>
+            <h3>Neha Arora — The Atelier</h3>
+            <p>An editorial portfolio for a couture designer. Scroll-driven chapters, a thread-styled custom cursor that reacts to context, and Lenis smooth scroll tying the sections together.</p>
+            <span class="card__tags">Next.js · GSAP · Lenis · Motion · ThreadCursor</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="web" style="--i:2" data-cursor="view">
+          <div class="card__visual">
+            <img src="assets/interior-motion.jpg" alt="ATELIER Quiet Chapters — interior studio hero with architectural photography" width="1280" height="800" loading="lazy" decoding="async">
+          </div>
+          <div class="card__body">
+            <h3>ATELIER — Interior Design</h3>
+            <p>A luxury architecture and interior design studio site — "Quiet Chapters." Project filters, detail templates, studio pages, and a validated enquiry form, with GSAP ScrollTrigger pacing the scroll.</p>
+            <span class="card__tags">Next.js · Tailwind · GSAP ScrollTrigger · React Hook Form</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tag="web" style="--i:3" data-cursor="view">
+          <div class="card__visual">
+            <img src="assets/nexus-motion.jpg" alt="Nexus dashboard — node-based workflow builder canvas with charts and sidebar" width="1280" height="800" loading="lazy" decoding="async">
+          </div>
+          <div class="card__body">
+            <h3>Nexus — AI Workspace</h3>
+            <p>A premium AI workspace concept: marketing surface plus a live dashboard — scripted agent runs, knowledge base, Recharts analytics, and a real React Flow node canvas you can drag, connect, and run.</p>
+            <span class="card__tags">Next.js · React Flow · Framer Motion · Recharts · TypeScript</span>
           </div>
         </article>
 
